@@ -1,4 +1,6 @@
 import { useNavigate } from "react-router-dom";
+import estoniaProfImg from "../../assets/estonia-prof.jpeg";
+import estoniaProfChristmasImg from "../../assets/estonia-prof-christmas.jpeg";
 import qaInJapanImg from "../../assets/qa_japan.png";
 import qaInOverseasImg from "../../assets/qa_overseas.png";
 import estonianClubImg from "../../assets/estonian_study_club.jpg";
@@ -15,6 +17,38 @@ interface PortalCardItem {
 }
 
 const PORTAL_CARDS: PortalCardItem[] = [
+  {
+    to: "https://jpee-pub.github.io/estonia-proficiency-test/",
+    title: "エストニア検定（お試し版）",
+    image: estoniaProfImg,
+    imageAlt: "夕暮れのタリン旧市街",
+    description: (
+      <>
+        <p>
+          「エストニアって、どこまで知っている？」を気軽に試せる、全10問・4択のクイズです。首都や国旗といった基本から、歌の祭典、インターネット投票、クリスマスの食卓まで出題します。
+        </p>
+        <p>
+          選ぶとその場で正解と解説が出て、最後にはスコアと称号が表示されます。所要時間は約3分。結果はそのままシェアできます👀
+        </p>
+      </>
+    ),
+  },
+  {
+    to: "https://jpee-pub.github.io/estonia-proficiency-test-christmas/",
+    title: "エストニア検定（クリスマス版）",
+    image: estoniaProfChristmasImg,
+    imageAlt: "タリン旧市街のクリスマスマーケット",
+    description: (
+      <>
+        <p>
+          サンタの名前はヨウルヴァナ、プレゼントの前には詩の朗読、そしてイブの前にはサウナへ。北欧の冬至祭りの名残が残る、エストニアのクリスマス・トリビア全10問です。
+        </p>
+        <p>
+          1問ごとに解説付きの4択で、所要時間は約3分。雪の旧市庁舎広場を眺めながら、季節のエストニアに触れてみてください🎄
+        </p>
+      </>
+    ),
+  },
   {
     to: "/eesti-portal/qa-in-japan",
     title: "留学・移住直前Q&A",
