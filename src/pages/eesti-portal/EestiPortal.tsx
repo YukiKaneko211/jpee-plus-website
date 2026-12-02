@@ -137,7 +137,7 @@ export default function EestiPortal() {
     <div className="pt-28 pb-16 px-4 max-w-5xl mx-auto min-h-[80vh] flex flex-col gap-12">
       <div className="text-center">
         <h1 className="text-4xl font-black tracking-wide text-[#0072ce] mb-3">エストニア情報</h1>
-        <p className="text-gray-600">
+        <p>
           エストニアについての留学、移住、現地の生活情報などを集約・発信するポータルページです。
         </p>
       </div>
@@ -161,12 +161,12 @@ export default function EestiPortal() {
             {/* 右側：テキストエリア */}
             <div className="p-5 flex flex-col justify-between gap-2 box-border flex-2">
               <div className="space-y-2 overflow-hidden">
-                <h2 className="text-xl md:text-2xl font-bold text-[#0072ce] group-hover:underline">
+                <h2 className="font-bold">
                   {card.title}
                 </h2>
-                <div className="text-gray-700 text-xs md:text-xl leading-relaxed space-y-1">
+                <p>
                   {card.description}
-                </div>
+                </p>
               </div>
 
             </div>

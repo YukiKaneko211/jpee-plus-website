@@ -127,6 +127,12 @@ export function Header() {
           >
             JPEE+Lab
           </Link>
+          <Link
+            to="/advent"
+            className="hover:text-[#003399] transition-colors cursor-pointer"
+          >
+            アドベント配信
+          </Link>
         </nav>
 
         {/* Mobile Menu Button */}
@@ -193,6 +199,13 @@ export function Header() {
             className="font-semibold text-left"
           >
             JPEE+Lab
+          </Link>
+          <Link
+            to="/advent"
+            onClick={() => setIsMenuOpen(false)}
+            className="font-semibold text-left"
+          >
+            アドベント配信
           </Link>
         </nav>
       )}
