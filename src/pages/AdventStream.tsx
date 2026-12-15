@@ -25,16 +25,17 @@ type ScheduleStop = {
   place?: string;
   description?: ReactNode;
   img?: string;
+  active: boolean;
 };
 
 const SCHEDULE: ScheduleStop[] = [
   {
+    active: false,
     date: "12月12日",
     weekday: "土",
     time: "20時",
     img: magnificon,
     title: "海外オタクイベントに突入！Magnificon@ポーランド ",
-    src: "https://www.youtube.com/live/XQyEMynrf58?si=79mDzAKimA-cduGa",
     place: "配信先: YouTube Live",
     description: (
       <>
@@ -51,6 +52,7 @@ const SCHEDULE: ScheduleStop[] = [
     ),
   },
   {
+    active: true,
     date: "12月19日",
     weekday: "土",
     time: "20時",
@@ -76,14 +78,29 @@ const SCHEDULE: ScheduleStop[] = [
       </>,
   },
   {
+    active: true,
     date: "12月26日",
     weekday: "土",
     time: "20時",
     title: "クリスマス・アフターパーティ",
-    place: "",
-    description: "",
+    src: "https://x.com/i/spaces/1vyQjKoyWXyvrW?s=20",
+    place: "配信先: JPEE+ Xスペース",
+    description: (
+      <>
+        パーティの後は、年末年始に備えてのんびりトーク。
+        <a
+          href="https://x.com/jpee_plus"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#0072ce] underline hover:text-[#005ea2]"
+        >
+          JPEE+のX
+        </a>スペースで気軽に交流しましょう！
+      </>
+    ),
   },
   {
+    active: true,
     date: "1月2日",
     weekday: "土",
     time: "20時",
@@ -152,8 +169,30 @@ export default function AdventStream() {
             {SCHEDULE.map((item, index) => (
               <li
                 key={item.date}
-                className="bg-white rounded-2xl border border-[#0072ce]/15 p-5 shadow-sm"
+                className="relative overflow-hidden bg-white rounded-2xl border border-[#0072ce]/15 p-5 shadow-sm"
               >
+
+                {/* 【変更】アーカイブ（item.src）の有無でオーバーレイ内の案内文言とクリック可否を分岐（カード内のボタンは元のまま） */}
+                {!item.active && (
+                  item.src ? (
+                    <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center bg-gray-600/60">
+                      <div className="rounded-lg border-4 border-red-600 bg-white/90 px-6 py-2 text-center font-black text-red-600 shadow-md">
+                        <span className="text-3xl tracking-widest">配信終了</span>
+                        <br />
+                        <span className="text-sm font-bold tracking-normal">クリックして配信アーカイブを確認</span>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="absolute inset-0 z-10 flex items-center justify-center bg-gray-600/60">
+                      <div className="rounded-lg border-4 border-red-600 bg-white/90 px-6 py-2 text-center font-black text-red-600 shadow-md">
+                        <span className="text-3xl tracking-widest">配信終了</span>
+                        <br />
+                        <span className="text-sm font-bold tracking-normal">アーカイブ準備中</span>
+                      </div>
+                    </div>
+                  )
+                )}
+
                 <div className="justify-center flex flex-wrap items-baseline">
                   <p className="text-lg mb-2 font-black text-[#0072ce]">
                     {item.date}
@@ -198,6 +237,6 @@ export default function AdventStream() {
           </ol>
         </section>
       </div>
-    </div>
+    </div >
   );
 }
