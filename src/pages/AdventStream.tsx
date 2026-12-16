@@ -37,6 +37,7 @@ const SCHEDULE: ScheduleStop[] = [
     img: magnificon,
     title: "海外オタクイベントに突入！Magnificon@ポーランド ",
     place: "配信先: YouTube Live",
+    src: "https://www.youtube.com/live/qkNDxRjpmCg?si=ZyhUXx4QXeKt-M2U",
     description: (
       <>
         <a
@@ -172,16 +173,22 @@ export default function AdventStream() {
                 className="relative overflow-hidden bg-white rounded-2xl border border-[#0072ce]/15 p-5 shadow-sm"
               >
 
-                {/* 【変更】アーカイブ（item.src）の有無でオーバーレイ内の案内文言とクリック可否を分岐（カード内のボタンは元のまま） */}
-                {!item.active && (
+{/* 【変更】アーカイブ（item.src）の有無でオーバーレイ内の案内文言とクリック可否を分岐（カード内のボタンは元のまま） */}
+{!item.active && (
                   item.src ? (
-                    <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center bg-gray-600/60">
+                    // 【変更】pointer-events-none を削除し、オーバーレイをクリック可能にする
+                    <a
+                      href={item.src}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="absolute inset-0 z-10 flex items-center justify-center bg-gray-600/60"
+                    >
                       <div className="rounded-lg border-4 border-red-600 bg-white/90 px-6 py-2 text-center font-black text-red-600 shadow-md">
                         <span className="text-3xl tracking-widest">配信終了</span>
                         <br />
                         <span className="text-sm font-bold tracking-normal">クリックして配信アーカイブを確認</span>
                       </div>
-                    </div>
+                    </a>
                   ) : (
                     <div className="absolute inset-0 z-10 flex items-center justify-center bg-gray-600/60">
                       <div className="rounded-lg border-4 border-red-600 bg-white/90 px-6 py-2 text-center font-black text-red-600 shadow-md">
