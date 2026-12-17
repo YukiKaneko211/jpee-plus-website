@@ -9,6 +9,7 @@ import { MemberGreeting } from "../components/6. MemberGreeting";
 import { Contact } from "../components/8. Contact";
 import { Intro } from "../components/1. Intro";
 import { Career } from "../components/9. Career";
+import { EestiMendanCTA } from "../components/EestiMendanCTA";
 
 export default function Home() {
   const location = useLocation();
@@ -38,6 +39,7 @@ export default function Home() {
       <Archive />
       <Contact />
       <Career />
+      <EestiMendanCTA />
     </main>
   );
 }

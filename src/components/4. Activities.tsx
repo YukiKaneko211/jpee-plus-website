@@ -5,6 +5,7 @@ import XLogo from "../assets/X_logo.png";
 import InstagramLogo from "../assets/Instagram_Glyph_Gradient.png";
 import ThreadsLogo from "../assets/threads-logo-black-01.png";
 import FacebookLogo from "../assets/facebook.svg";
+import SubstackLogo from "../assets/substack.png";
 
 const DiscordIcon = () => (
   <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="w-6 h-6">
@@ -87,7 +88,8 @@ const activities = [
         <a href="https://x.com/jpee_plus" target="_blank" rel="noopener noreferrer" className="text-[#0072ce] underline hover:text-[#005ea2] transition-colors">X</a>、
         <a href="https://www.instagram.com/jpee.plus/" target="_blank" rel="noopener noreferrer" className="text-[#0072ce] underline hover:text-[#005ea2] transition-colors">Instagram</a>、
         <a href="https://www.threads.net/@jpee.plus" target="_blank" rel="noopener noreferrer" className="text-[#0072ce] underline hover:text-[#005ea2] transition-colors">Threads</a>、
-        <a href="https://www.facebook.com/jpee.plus" target="_blank" rel="noopener noreferrer" className="text-[#0072ce] underline hover:text-[#005ea2] transition-colors">Facebook</a>など、各種SNSで情報発信中！
+        <a href="https://www.facebook.com/jpee.plus" target="_blank" rel="noopener noreferrer" className="text-[#0072ce] underline hover:text-[#005ea2] transition-colors">Facebook</a>、
+        <a href="https://substack.com/@jpeeplus?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="text-[#0072ce] underline hover:text-[#005ea2] transition-colors">Substack</a>など、各種SNSで情報発信中！
       </>
     ),
     status: "活動中",
@@ -118,7 +120,7 @@ export function Activities() {
                   <h3 className="text-lg font-semibold text-[#0072ce]">{activity.title}</h3>
                 </div>
                 <div className="text-black text-sm mb-4">{activity.description}</div>
-                
+
                 {activity.title === "その他SNS" && (
                   <div className="mt-auto flex flex-wrap items-center gap-4 pt-4">
                     <a href="https://x.com/jpee_plus" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
@@ -132,6 +134,9 @@ export function Activities() {
                     </a>
                     <a href="https://www.facebook.com/jpee.plus" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
                       <img src={FacebookLogo} alt="Facebook" className="w-6 h-6 object-contain" />
+                    </a>
+                    <a href="https://substack.com/@jpeeplus?utm_campaign=profile&utm_medium=profile-page" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
+                      <img src={SubstackLogo} alt="Substack" className="w-8 h-8 object-contain" />
                     </a>
                   </div>
                 )}

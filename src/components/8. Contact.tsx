@@ -52,13 +52,15 @@ export function Contact() {
                 className="block h-full"
               >
                 <Card
-                  className="p-6 hover:bg-[#0072ce] hover:text-white flex flex-col items-center text-center transition-colors"
+                  className="group p-6 hover:bg-[#0072ce] hover:text-white flex flex-col items-center text-center transition-colors"
                 >
                   <div className="rounded-lg flex items-center justify-center">
-                    <Icon className="hover:text-white" size={24} />
+                    <Icon className="text-[#0072ce] group-hover:text-white transition-colors" size={24} />
                   </div>
-                  <h3>{method.title}</h3>
-                  <p className="hover:text-white text-sm mb-6">{method.description}</p>
+                  <h3 className="group-hover:text-white transition-colors">{method.title}</h3>
+                  <p className="text-black group-hover:text-white text-sm mb-6 transition-colors">
+                    {method.description}
+                  </p>
                 </Card>
               </a>
             );

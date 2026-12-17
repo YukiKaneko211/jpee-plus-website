@@ -9,6 +9,7 @@ import { Footer } from "./components/Footer";
 
 import "./styles/globals.css";
 import AboutEstonia from "./pages/eesti-portal/AboutEstonia";
+import AdventStream from "./pages/AdventStream";
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/jpee-plus-lab" element={<JpeePlusLab />} />
+          <Route path="/advent" element={<AdventStream />} />
           <Route path="/eesti-portal" element={<EestiPortal />} />
           <Route path="/eesti-portal/qa" element={<Navigate to="/eesti-portal/qa-in-japan" replace />} />
           <Route path="/eesti-portal/qa-in-japan" element={<QAInJapan />} />

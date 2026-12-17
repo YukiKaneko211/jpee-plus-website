@@ -19,6 +19,7 @@ export function Footer() {
               <li><Link to="/" className="text-white hover:text-[#003256] transition-colors">JPEE+について</Link></li>
               <li><Link to="/eesti-portal" className="text-white hover:text-[#003256] transition-colors">エストニア情報</Link></li>
               <li><Link to="/jpee-plus-lab" className="text-white hover:text-[#003256] transition-colors">JPEE+Lab</Link></li>
+              <li><Link to="/advent" className="text-white hover:text-[#003256] transition-colors">アドベント配信</Link></li>
             </ul>
           </div>
 

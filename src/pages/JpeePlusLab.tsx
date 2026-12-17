@@ -6,7 +6,7 @@ export default function JpeePlusLab() {
     <div className="pt-28 pb-16 px-4 max-w-7xl mx-auto min-h-[80vh] flex flex-col items-center">
       <div className="text-center mb-10">
         <h1 className="text-4xl font-black tracking-wide text-[#0072ce] mb-3">JPEE+Lab</h1>
-        <p className="text-gray-600">
+        <p>
           <s>社長やメンバーの道楽</s>JPEE+で開発した様々な楽しいプロジェクトです。随時更新中！
         </p>
       </div>

@@ -169,19 +169,19 @@ export function MemberGreeting() {
                           />
                         </div>
 
-                        <div className="text-center md:text-left">
+                        <div className="text-center">
                           <h3 className="text-xl text-[#0072ce] font-bold mb-1">{member.name}</h3>
                           <p className="text-sm my-2">{member.role}</p>
 
                           {member.location && (
-                            <div className="flex items-center gap-1 text-sm my-2 justify-center md:justify-start">
+                            <div className="flex items-center gap-1 text-sm my-2 justify-center">
                               <MapPin size={16} />
                               <span>{member.location}</span>
                             </div>
                           )}
 
                           {member.links && member.links.length > 0 && (
-                            <div className="flex flex-wrap gap-4 my-2 justify-center md:justify-start">
+                            <div className="flex flex-wrap gap-4 my-2 justify-center">
                               {member.links.map((link, linkIndex) => (
                                 <a
                                   key={linkIndex}
@@ -203,7 +203,7 @@ export function MemberGreeting() {
                             <div onClick={(e) => e.stopPropagation()}>
                               <Accordion type="single" collapsible className="w-full my-2">
                                 <AccordionItem value="item-1" className="border-b-0">
-                                  <AccordionTrigger className="py-0 [&>svg]:translate-y-[-0.5px] [&>svg]:translate-x-[-10px] text-sm text-[#0072ce] items-center translate-x-3 justify-center hover:underline md:justify-start">
+                                  <AccordionTrigger className="py-0 [&>svg]:translate-y-[-0.5px] [&>svg]:translate-x-[-10px] text-sm text-[#0072ce] items-center translate-x-3 justify-center hover:underline">
                                     自己紹介・略歴
                                   </AccordionTrigger>
                                   <AccordionContent>

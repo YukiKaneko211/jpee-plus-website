@@ -1,4 +1,6 @@
 import { useNavigate } from "react-router-dom";
+import estoniaProfImg from "../../assets/estonia-prof.jpeg";
+import estoniaProfChristmasImg from "../../assets/estonia-prof-christmas.jpeg";
 import qaInJapanImg from "../../assets/qa_japan.png";
 import qaInOverseasImg from "../../assets/qa_overseas.png";
 import estonianClubImg from "../../assets/estonian_study_club.jpg";
@@ -15,6 +17,38 @@ interface PortalCardItem {
 }
 
 const PORTAL_CARDS: PortalCardItem[] = [
+  {
+    to: "https://jpee-pub.github.io/estonia-proficiency-test/",
+    title: "エストニア検定（お試し版）",
+    image: estoniaProfImg,
+    imageAlt: "夕暮れのタリン旧市街",
+    description: (
+      <>
+        <p>
+          「エストニアって、どこまで知っている？」を気軽に試せる、全10問・4択のクイズです。首都や国旗といった基本から、歌の祭典、インターネット投票、クリスマスの食卓まで出題します。
+        </p>
+        <p>
+          選ぶとその場で正解と解説が出て、最後にはスコアと称号が表示されます。所要時間は約3分。結果はそのままシェアできます👀
+        </p>
+      </>
+    ),
+  },
+  {
+    to: "https://jpee-pub.github.io/estonia-proficiency-test-christmas/",
+    title: "エストニア検定（クリスマス版）",
+    image: estoniaProfChristmasImg,
+    imageAlt: "タリン旧市街のクリスマスマーケット",
+    description: (
+      <>
+        <p>
+          サンタの名前はヨウルヴァナ、プレゼントの前には詩の朗読、そしてイブの前にはサウナへ。北欧の冬至祭りの名残が残る、エストニアのクリスマス・トリビア全10問です。
+        </p>
+        <p>
+          1問ごとに解説付きの4択で、所要時間は約3分。雪の旧市庁舎広場を眺めながら、季節のエストニアに触れてみてください🎄
+        </p>
+      </>
+    ),
+  },
   {
     to: "/eesti-portal/qa-in-japan",
     title: "留学・移住直前Q&A",
@@ -103,7 +137,7 @@ export default function EestiPortal() {
     <div className="pt-28 pb-16 px-4 max-w-5xl mx-auto min-h-[80vh] flex flex-col gap-12">
       <div className="text-center">
         <h1 className="text-4xl font-black tracking-wide text-[#0072ce] mb-3">エストニア情報</h1>
-        <p className="text-gray-600">
+        <p>
           エストニアについての留学、移住、現地の生活情報などを集約・発信するポータルページです。
         </p>
       </div>
@@ -127,12 +161,12 @@ export default function EestiPortal() {
             {/* 右側：テキストエリア */}
             <div className="p-5 flex flex-col justify-between gap-2 box-border flex-2">
               <div className="space-y-2 overflow-hidden">
-                <h2 className="text-xl md:text-2xl font-bold text-[#0072ce] group-hover:underline">
+                <h2 className="font-bold">
                   {card.title}
                 </h2>
-                <div className="text-gray-700 text-xs md:text-xl leading-relaxed space-y-1">
+                <p>
                   {card.description}
-                </div>
+                </p>
               </div>
 
             </div>
